@@ -48,14 +48,28 @@ The vision includes 4–8 player online cooperation, proximity voice chat, diffe
 
 ## 🎨 Art direction
 
-Stylized low-poly 3D, colorful industrial environments, readable equipment and expressive characters. The artwork above is an original concept graphic, not a screenshot or final asset.
+Stylized industrial 3D with readable equipment, warm lighting, cool shadows and a distinctive color palette. The visual direction is now established through an experimental warehouse corner and a 20-meter modular aisle. These are art and performance prototypes, not finished gameplay. The cover above remains original concept artwork.
+
+## 🚧 Latest development update — December 16, 2026
+
+**Milestone 002: From concept to 3D environments**
+
+- Completed the initial development environment and selected the visual direction after comparing several art styles.
+- Built a reusable warehouse kit and an experimental aisle populated with hundreds of parcels and containers.
+- Refined lighting, materials, signage readability and visual depth.
+- Reduced rendering overhead in the test scene by approximately 43% in draw calls and 45% in rendered triangles. Full-game performance remains untested.
+- Next milestone: first-person movement and physical parcel interactions.
+
+The project remains in early development. International accessibility and multilingual support are design goals, not completed features.
 
 ## Development roadmap
 
 | Milestone | Status |
 | :--- | :--- |
 | Game concept | 🟢 Defined |
-| Development environment | 🟡 In progress |
+| Development environment | 🟢 Initial setup complete |
+| Visual direction and modular art prototype | 🟢 Complete |
+| First-person controller and interactions | 🟡 Next milestone |
 | First playable prototype | ⚪ Planned |
 | Core logistics gameplay | ⚪ Planned |
 | Cooperative multiplayer | ⚪ Planned |
@@ -63,6 +77,8 @@ Stylized low-poly 3D, colorful industrial environments, readable equipment and e
 | Steam release | ⚪ Long-term goal |
 
 ## 📰 Development diary
+
+**002 — From concept to 3D environments** · December 16, 2026 (see latest update above)
 
 [001 — The beginning](./devlog/001.md) · December 2026
 
@@ -72,7 +88,7 @@ Stylized low-poly 3D, colorful industrial environments, readable equipment and e
 
 ARMAZÓN es un proyecto de simulación logística cooperativa en primera persona. Queremos que cada jornada sea una aventura diferente: trabajar con amigos, organizar pedidos, resolver imprevistos y disfrutar del caos cuando las cosas no salen según lo previsto.
 
-El objetivo es combinar tareas logísticas creíbles con humor, físicas divertidas y una estética 3D estilizada. Actualmente estamos preparando el entorno de desarrollo; todavía no existe una demo pública ni una fecha de lanzamiento anunciada.
+El objetivo es combinar tareas logísticas creíbles con humor, físicas divertidas y una estética 3D estilizada. Ya hemos completado la preparación inicial y definido la dirección artística mediante un rincón experimental y un pasillo modular de 20 metros. Hemos mejorado la iluminación, los materiales y el rendimiento de las escenas de prueba. El siguiente paso será desarrollar el movimiento en primera persona y las interacciones físicas con paquetes. Queremos preparar el juego para un público internacional, con soporte multidioma. Todavía no existe una demo pública ni una fecha de lanzamiento anunciada.
 
 ## ⭐ Follow the journey
 
